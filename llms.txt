@@ -1,0 +1,9 @@
+# JJ
+
+JJ is an experimental peer-to-peer network with its own coin. Computers that join it mine blocks with an ordinary processor (RandomX), carry end-to-end encrypted messages and mail, serve sites and answer for names; the network pays them in JJ.
+
+Status: experiment. Not on mainnet. No public network yet; a small test network runs at home and a public test network is planned.
+
+- Site: https://jj-chain.com/
+- Reporting problems: https://jj-chain.com/gripe/ (also reachable as jj.gripe)
+- Organization: https://github.com/jj-chain
