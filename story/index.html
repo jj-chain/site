@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JJ: the story</title>
+<meta name="description" content="JJ started with a gripe: money with nowhere to go, and lives carried by companies that sell them. Four jobs, one network.">
+<meta name="theme-color" content="#1A0D2E">
+<link rel="canonical" href="https://jj-chain.com/story/">
+<link rel="icon" href="/jj-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; --kenar: clamp(18px, 3.4vw, 52px); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; background: #1A0D2E; color: #F5F3EE; }
+  body { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 15px; line-height: 1.7; background: radial-gradient(120vw 80vh at 85% -10%, rgba(124,58,237,.28), transparent 60%), radial-gradient(90vw 70vh at -10% 110%, rgba(40,168,240,.16), transparent 60%), #1A0D2E; background-attachment: fixed; }
+  html[lang="tr"] [data-l="en"], html[lang="en"] [data-l="tr"] { display: none !important; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 14px var(--kenar); }
+  header a, header button { color: #F5F3EE; text-decoration: none; font: 600 12px "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; background: none; border: 0; cursor: pointer; padding: 12px 0; }
+  header a:hover, header button:hover { color: #E890C0; }
+  header .ad { font: 400 clamp(26px, 2.5vw, 40px)/1 "Instrument Serif", serif; letter-spacing: 0; text-transform: none; }
+  nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); }
+  nav button { color: #9C97A8; min-width: 30px; }
+  main { padding: 5vh var(--kenar) 10vh; }
+  .iki { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 6vw; align-items: start; }
+  h1 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: clamp(44px, 7vw, 104px); line-height: 1.02; letter-spacing: -.018em; margin: 0; }
+  h1 em { color: #E890C0; }
+  h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 30px; line-height: 1.15; margin: 0 0 8px; color: #28A8F0; }
+  section { border-top: 1px solid rgba(245, 243, 238, 0.18); padding: 26px 0; }
+  .iki > div > section:first-child, .iki > div > section[data-l="tr"]:nth-child(2) { border-top: 0; padding-top: 0; }
+  p { margin: 0 0 12px; max-width: 62ch; color: rgba(245, 243, 238, 0.86); }
+  .buyuk { font: 400 clamp(22px, 2.2vw, 32px)/1.3 "Instrument Serif", serif; color: #F5F3EE; }
+  a.bag { color: #F5F3EE; border-bottom: 1px solid #E890C0; text-decoration: none; }
+  a.bag:hover { color: #E890C0; }
+  .isler { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 9vh 0; border-bottom: 1px solid rgba(245,243,238,.18); }
+  .isler div { padding: 28px 22px 30px 0; border-top: 3px solid var(--c); }
+  .isler div + div { padding-left: 22px; border-left: 1px solid rgba(245,243,238,.12); }
+  .isler b { display: block; font: 400 34px/1.1 "Instrument Serif", serif; margin-bottom: 10px; }
+  .isler span { display: block; color: rgba(245,243,238,.8); font-size: 13.5px; }
+  footer { display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; padding: 22px var(--kenar) 34px; border-top: 1px solid rgba(245,243,238,.18); font-size: 12px; color: #9C97A8; }
+  footer a { color: #CFCBD8; text-decoration: none; } footer a:hover { color: #E890C0; }
+  @media (max-width: 820px) { .iki { grid-template-columns: 1fr; gap: 5vh; } .isler { grid-template-columns: 1fr 1fr; } .isler div:nth-child(3) { padding-left: 0; border-left: 0; } }
+</style>
+<script>
+(function(){var d=null;try{d=localStorage.getItem("jj-dil")}catch(e){}
+if(d!=="tr"&&d!=="en")d=(navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en";
+document.documentElement.lang=d;
+window.jjDil=function(){var y=document.documentElement.lang==="en"?"tr":"en";document.documentElement.lang=y;try{localStorage.setItem("jj-dil",y)}catch(e){}}})();
+</script>
+</head>
+<body>
+<header>
+  <a class="ad" href="/">JJ</a>
+  <nav>
+    <a href="/story/"><span data-l="en">Story</span><span data-l="tr">Hikâye</span></a>
+    <a href="/gripe/"><span data-l="en">Gripe</span><span data-l="tr">Şikâyet</span></a>
+    <a href="https://github.com/jj-chain">GitHub</a>
+    <button onclick="jjDil()" aria-label="Language"><span data-l="en">TR</span><span data-l="tr">EN</span></button>
+  </nav>
+</header>
+<main>
+  <div class="iki">
+    <h1><span data-l="en">JJ started with a <em>gripe.</em></span><span data-l="tr">JJ bir <em>şikâyetle</em> başladı.</span></h1>
+    <div>
+      <section data-l="en">
+        <p class="buyuk">A people's network. What you earn here, you spend here.</p>
+      </section>
+      <section data-l="tr">
+        <p class="buyuk">Halkın ağı. Burada kazandığını burada harcarsın.</p>
+      </section>
+      <section data-l="en">
+        <h2>Money with nowhere to go</h2>
+        <p>Bitcoin taught us to write money in a book nobody can close. But it never built a world to spend that money in. Computers have been working for years and earning rewards; with those rewards you cannot open a site, send a message, or get a job done.</p>
+      </section>
+      <section data-l="tr">
+        <h2>Gidecek yeri olmayan para</h2>
+        <p>Bitcoin bize parayı kimsenin kapatamadığı bir deftere yazmayı öğretti. Ama o parayı harcayacak bir dünya kurmadı. Bilgisayarlar yıllardır çalışıp ödül kazanıyor; o ödülle bir site açamaz, bir mesaj gönderemez, bir iş yaptıramazsın.</p>
+      </section>
+      <section data-l="en">
+        <h2>Lives carried by companies</h2>
+        <p>Meanwhile people share their conversations, their photos and their lives through companies that sell their data. Fake addresses imitate real ones, and people are robbed by a single letter.</p>
+        <p>JJ exists for that.</p>
+      </section>
+      <section data-l="tr">
+        <h2>Şirketlerin taşıdığı hayatlar</h2>
+        <p>Öte yanda insanlar sohbetini, fotoğrafını, hayatını verisini satan şirketler üzerinden paylaşıyor. Sahte adresler gerçeğini taklit ediyor, insanlar tek bir harf yüzünden soyuluyor.</p>
+        <p>JJ bunun için var.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="isler" data-l="en">
+    <div style="--c:#D97706"><b>Money</b><span>Mine with an ordinary processor. Send and receive JJ.</span></div>
+    <div style="--c:#0D9488"><b>Messages</b><span>Encrypted end to end. Nodes carry them and cannot read them.</span></div>
+    <div style="--c:#16A34A"><b>Mail</b><span>The same, for mail. Only the recipient opens the envelope.</span></div>
+    <div style="--c:#7C3AED"><b>Names and sites</b><span>Your name is your address, your mailbox, your site and your wallet.</span></div>
+  </div>
+  <div class="isler" data-l="tr">
+    <div style="--c:#D97706"><b>Para</b><span>Sıradan bir işlemciyle kazarsın. JJ gönderir, JJ alırsın.</span></div>
+    <div style="--c:#0D9488"><b>Mesaj</b><span>Uçtan uca şifreli. Düğümler taşır, içini okuyamaz.</span></div>
+    <div style="--c:#16A34A"><b>Mail</b><span>Aynısı mail için. Zarfı yalnız alıcısı açar.</span></div>
+    <div style="--c:#7C3AED"><b>İsim ve site</b><span>İsmin; adresin, posta kutun, siten ve cüzdanındır.</span></div>
+  </div>
+
+  <div class="iki">
+    <h1><span data-l="en">Money is open, conversation is <em>closed.</em></span><span data-l="tr">Para açık, sohbet <em>kapalı.</em></span></h1>
+    <div>
+      <section data-l="en">
+        <p>Everyone can see what the network earned. Nobody can see who wrote what to whom, including us.</p>
+        <p>A computer that joins JJ does real work, and the network pays it in JJ for that work.</p>
+      </section>
+      <section data-l="tr">
+        <p>Ağın ne kazandığını herkes görür. Kimin kime ne yazdığını kimse göremez, biz de göremeyiz.</p>
+        <p>JJ'ye katılan bilgisayar gerçek iş yapar, ağ da o işin karşılığını JJ olarak öder.</p>
+      </section>
+      <section data-l="en">
+        <h2>Where it stands</h2>
+        <p>JJ is an experiment. It is not on mainnet and there is no public network yet. A small test network runs at home. A public test network comes next.</p>
+      </section>
+      <section data-l="tr">
+        <h2>Bugün nerede</h2>
+        <p>JJ bir deney. Ana ağda değil, herkese açık bir ağ da henüz yok. Evde küçük bir test ağı çalışıyor. Sırada herkese açık test ağı var.</p>
+      </section>
+      <section data-l="en">
+        <h2>Got a gripe? Good.</h2>
+        <p>We publish JJ so that it can be broken. If you find a hole, bring it to <a class="bag" href="/gripe/">jj.gripe</a>.</p>
+      </section>
+      <section data-l="tr">
+        <h2>Şikâyetin mi var? İyi.</h2>
+        <p>JJ'yi kırılabilsin diye yayınlıyoruz. Bir açık bulursan <a class="bag" href="/gripe/">jj.gripe</a> adresine getir.</p>
+      </section>
+    </div>
+  </div>
+</main>
+<footer>
+  <span><span data-l="en">JJ is an experiment. Not on mainnet. No public network yet.</span><span data-l="tr">JJ bir deney. Ana ağda değil. Herkese açık ağ henüz yok.</span></span>
+  <span><a href="/">jj-chain.com</a> &nbsp;·&nbsp; <a href="/gripe/">jj.gripe</a> &nbsp;·&nbsp; <a href="https://github.com/jj-chain">github.com/jj-chain</a></span>
+</footer>
+</body>
+</html>
